@@ -1,0 +1,13 @@
+.main{
+    display: block;
+    height: 100vh;
+    /* background: linear-gradient(to bottom right ,#0100EC,#fb36f4); */
+}
+
+.header-nav a{
+    text-decoration: none;
+}
+
+.header{
+    text-decoration: black;
+}
